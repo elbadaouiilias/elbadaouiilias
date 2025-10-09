@@ -1,16 +1,29 @@
-## Hi there 👋
+# 👋 Hi, I'm Amine Haddad
 
-<!--
-**elbadaouiilias/elbadaouiilias** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Master's student in **Applied Mathematics and Data Science (MIADS)** at *Université Paris Cité*.  
+📚 Following additional courses from **M2MO** (Sorbonne Université) and **MVA** (ENS Paris-Saclay).
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 Interests
+- Probability theory & stochastic models  
+- Random matrix theory  
+- Diffusion models in machine learning  
+- Optimization & deep learning  
+
+---
+
+### 🛠️ Skills
+Python • PyTorch • Probability • Statistics • Optimization  
+
+---
+
+### 📂 Projects coming soon
+- Optimization algorithms  
+- Random matrix simulations  
+- Diffusion model implementations  
+
+---
+
+📫 **LinkedIn:** [Your LinkedIn link]  
+💻 **Portfolio:** [GitHub link once ready]
